@@ -1,1 +1,1 @@
-## tomcat安装以后，从其他机器无法访问tomcat问题。
+[mac下tomcat无法访问问题](https://github.com/39627020/experience/wiki/tomcat%E5%AE%89%E8%A3%85%E4%BB%A5%E5%90%8E%EF%BC%8C%E4%BB%8E%E5%85%B6%E4%BB%96%E6%9C%BA%E5%99%A8%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AEtomcat%E9%97%AE%E9%A2%98%E3%80%82)
