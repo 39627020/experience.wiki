@@ -1,0 +1,1 @@
+[HTML5 Server-Sent Events介绍](http://www.cnblogs.com/wintersun/archive/2014/05/18/3735160.html)
