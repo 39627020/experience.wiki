@@ -3,6 +3,7 @@
 * Java函数的不定参数
 * [解决tomcat get参数乱码问题](https://github.com/39627020/experience/wiki/%E8%A7%A3%E5%86%B3tomcat-get%E5%8F%82%E6%95%B0%E4%B9%B1%E7%A0%81%E9%97%AE%E9%A2%98)
 * Java实现多语言支持 
+* [Mybatis Type handler null问题解决](https://github.com/39627020/experience/wiki/%E8%A7%A3%E5%86%B3Mybatis-Type-handler-was-null-%E9%97%AE%E9%A2%98)
 
 #### Linux
 
