@@ -27,3 +27,4 @@
 #### GIT
 * [添加public key到git库](https://github.com/39627020/experience/wiki/%E6%B7%BB%E5%8A%A0%E7%94%A8%E6%88%B7public-key%E5%88%B0git%E5%BA%93)
 * [在服务器添加空白git库](https://github.com/39627020/experience/wiki/%E5%9C%A8%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%88%9B%E5%BB%BA%E7%A9%BA%E7%99%BDgit%E5%BA%93)
+* [推送本地git库到其他服务器](https://github.com/39627020/experience/wiki/%E5%B0%86%E6%9C%AC%E5%9C%B0git%E5%BA%93push%E5%88%B0%E5%85%B6%E4%BB%96%E6%9C%8D%E5%8A%A1%E5%99%A8)
